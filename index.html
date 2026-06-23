@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Facelift Tanpa Botox — Wajah Kencang Jangka Panjang Tanpa Jarum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<noscript><style>.anim{opacity:1;transform:none!important}</style></noscript>
+<style>
+/* ── Reset ─────────────────────────────────────────── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter',sans-serif;
+  background:#FDFAF7;
+  color:#1C1418;
+  line-height:1.75;
+  font-size:17px;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{text-decoration:none}
+
+/* ── Tokens ─────────────────────────────────────────── */
+:root{
+  --p:  #7B3A50;
+  --pd: #5C2B3C;
+  --a:  #A87848;
+  --ad: #8E6438;
+  --bg: #FDFAF7;
+  --bga:#F5EDE7;
+  --bgd:#1A0E14;
+  --tx: #1C1418;
+  --txm:#6B5760;
+  --brd:#E4D4CC;
+  --prc:#A09898;
+}
+
+/* ── Typography ─────────────────────────────────────── */
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.15}
+
+/* ── Container ──────────────────────────────────────── */
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px}
+
+/* ── Animations ─────────────────────────────────────── */
+.anim{opacity:0;transform:translateY(26px);transition:opacity .55s ease,transform .55s ease}
+.anim.in{opacity:1;transform:translateY(0)}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+@media(prefers-reduced-motion:reduce){.anim{opacity:1;transform:none;transition:none}}
+
+/* ── Buttons ─────────────────────────────────────────── */
+.btn{
+  display:inline-block;
+  font-family:'Inter',sans-serif;
+  font-size:17px;font-weight:600;
+  line-height:1;padding:18px 40px;
+  border-radius:8px;border:none;
+  cursor:pointer;text-align:center;
+  transition:background .2s,transform .15s;
+}
+.btn-rose{background:var(--p);color:#fff}
+.btn-rose:hover{background:var(--pd);transform:scale(1.015)}
+.btn-amber{background:var(--a);color:#fff}
+.btn-amber:hover{background:var(--ad);transform:scale(1.015)}
+
+
+/* ════════════════════════════════════════════════════════
+   HERO — desktop: 2 col full-screen | mobile: Opsi D bg
+════════════════════════════════════════════════════════ */
+
+.hero{
+  min-height:100vh;min-height:100svh;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:stretch;
+  position:relative;
+  overflow:hidden;
+  background:var(--bga);
+}
+
+/* ── Left col: text ──────────────────────────── */
+.hero-text{
+  display:flex;flex-direction:column;
+  justify-content:center;
+  padding:80px 56px 80px 48px;
+  position:relative;z-index:1;
+}
+.hero-eyebrow{
+  font-family:'Inter',sans-serif;
+  font-size:11px;font-weight:600;
+  letter-spacing:2.5px;text-transform:uppercase;
+  color:var(--a);margin-bottom:22px;
+}
+.hero-h1{
+  font-size:48px;font-weight:700;
+  color:var(--tx);line-height:1.12;
+  letter-spacing:-.4px;
+  max-width:560px;margin-bottom:22px;
+}
+.hero-sub{
+  font-size:17px;color:var(--txm);
+  line-height:1.7;max-width:460px;
+  margin-bottom:36px;
+}
+.hero-sub strong{color:var(--tx)}
+.hero-actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.hero-actions .btn{min-width:300px}
+.hero-note{font-size:13px;color:var(--txm)}
+
+/* ── Right col: image ────────────────────────── */
+.hero-img{overflow:hidden}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:center 15%}
+
+/* ── MOBILE: image as full background ─────────── */
+@media(max-width:768px){
+  .hero{
+    grid-template-columns:1fr;
+    min-height:100svh;
+  }
+  .hero-img{
+    position:absolute;inset:0;z-index:0;
+  }
+  .hero-img img{object-position:center 20%}
+  .hero-img::after{
+    content:'';position:absolute;inset:0;
+    background:linear-gradient(
+      to bottom,
+      rgba(18,8,13,.28) 0%,
+      rgba(18,8,13,.55) 42%,
+      rgba(18,8,13,.82) 72%,
+      rgba(18,8,13,.93) 100%
+    );
+  }
+  .hero-text{
+    position:relative;z-index:1;
+    min-height:100svh;
+    justify-content:flex-end;
+    padding:48px 20px 52px;
+  }
+  .hero-h1{
+    font-size:23px;line-height:1.22;
+    max-width:100%;margin-bottom:14px;
+    letter-spacing:0;color:#fff;
+  }
+  .hero-sub{
+    font-size:15px;max-width:100%;
+    margin-bottom:28px;
+    color:rgba(255,255,255,.78);
+  }
+  .hero-sub strong{color:#fff}
+  .hero-eyebrow{color:var(--a)}
+  .hero-actions{align-items:stretch;width:100%}
+  .hero-actions .btn{min-width:0;width:100%;font-size:16px;padding:16px 20px}
+  .hero-note{color:rgba(255,255,255,.55)}
+}
+
+@media(min-width:769px) and (max-width:1024px){
+  .hero-text{padding:64px 40px 64px 40px}
+  .hero-h1{font-size:40px}
+}
+
+
+/* ════════════════════════════════════════════════════════
+   SECTION — PROBLEM
+════════════════════════════════════════════════════════ */
+
+.s-problem{background:var(--bga);padding:92px 0}
+
+.problem-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:68px;align-items:center;
+}
+
+.problem-text h2{
+  font-size:34px;font-weight:600;
+  color:var(--tx);margin-bottom:24px;
+}
+
+.problem-list{
+  list-style:none;margin:0 0 24px;
+  display:flex;flex-direction:column;gap:10px;
+}
+.problem-list li{
+  display:flex;gap:12px;
+  font-size:16px;color:var(--tx);line-height:1.55;
+}
+.problem-list li::before{
+  content:'•';color:var(--p);
+  font-size:22px;line-height:1.3;
+  flex-shrink:0;
+}
+.problem-body{font-size:16px;color:var(--txm);margin-bottom:18px;line-height:1.7}
+
+.efek-pill{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--p);color:#fff;
+  font-family:'Inter',sans-serif;
+  font-size:12px;font-weight:700;
+  padding:7px 14px;border-radius:4px;
+  letter-spacing:.6px;margin-bottom:18px;
+}
+
+.problem-photo{
+  border-radius:14px;overflow:hidden;
+  box-shadow:0 24px 64px rgba(123,58,80,.14);
+  aspect-ratio:4/5;
+}
+.problem-photo img{width:100%;height:100%;object-fit:cover}
+
+@media(max-width:768px){
+  .s-problem{padding:56px 0}
+  .problem-grid{grid-template-columns:1fr;gap:32px}
+  .problem-photo{order:-1;aspect-ratio:4/3;border-radius:10px}
+  .problem-text h2{font-size:26px}
+}
+
+
+/* ════════════════════════════════════════════════════════
+   SECTION — AGITATION
+════════════════════════════════════════════════════════ */
+
+.s-agitation{background:var(--bg);padding:92px 0;text-align:center}
+
+.agitation-box{max-width:700px;margin:0 auto}
+.agitation-box h2{font-size:34px;font-weight:600;margin-bottom:28px}
+.agitation-box p{
+  font-size:16px;color:var(--txm);
+  margin-bottom:18px;line-height:1.75;
+}
+.agitation-box p strong{color:var(--tx)}
+
+.stark{
+  font-family:'Playfair Display',serif;
+  font-size:22px;font-weight:600;font-style:italic;
+  color:var(--p);
+  border-left:3px solid var(--a);
+  padding-left:20px;text-align:left;
+  margin:32px 0;line-height:1.4;
+}
+
+@media(max-width:768px){
+  .s-agitation{padding:56px 0}
+  .agitation-box h2{font-size:26px}
+  .stark{font-size:18px}
+}
+
+
+/* ════════════════════════════════════════════════════════
+   SECTION — FOR WHO
+════════════════════════════════════════════════════════ */
+
+.s-forwho{background:var(--bgd);padding:92px 0}
+
+.forwho-box{max-width:680px;margin:0 auto;text-align:center}
+.forwho-box h2{
+  font-size:34px;font-weight:600;
+  color:#fff;margin-bottom:14px;
+}
+.forwho-lead{color:rgba(255,255,255,.55);font-size:16px;margin-bottom:40px}
+
+.forwho-items{
+  display:flex;flex-direction:column;
+  gap:14px;text-align:left;
+}
+.forwho-item{
+  display:flex;align-items:flex-start;gap:14px;
+  color:rgba(255,255,255,.86);
+  font-size:16px;line-height:1.6;
+  padding:16px 20px;
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:10px;
+  background:rgba(255,255,255,.04);
+  transition:border-color .2s,background .2s;
+}
+.forwho-item:hover{
+  border-color:rgba(168,120,72,.4);
+  background:rgba(168,120,72,.06);
+}
+.forwho-icon{color:var(--a);font-size:16px;margin-top:2px;flex-shrink:0}
+
+@media(max-width:768px){
+  .s-forwho{padding:56px 0}
+  .forwho-box h2{font-size:26px}
+  .forwho-item{font-size:15px;padding:14px 16px}
+}
+
+
+/* ════════════════════════════════════════════════════════
+   SECTION — SOLUTION / LIFT
+════════════════════════════════════════════════════════ */
+
+.s-lift{background:var(--bga);padding:92px 0}
+
+.lift-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:68px;align-items:center;
+}
+
+.lift-text h2{font-size:34px;font-weight:600;margin-bottom:16px}
+.lift-text > p{color:var(--txm);font-size:16px;margin-bottom:32px;line-height:1.7}
+
+.lift-cards{display:flex;flex-direction:column;gap:14px}
+.lift-card{
+  display:flex;align-items:flex-start;gap:16px;
+  padding:18px 20px;
+  background:#fff;border-radius:10px;
+  border:1px solid var(--brd);
+  transition:border-color .2s,box-shadow .2s;
+}
+.lift-card:hover{
+  border-color:var(--p);
+  box-shadow:0 4px 20px rgba(123,58,80,.09);
+}
+.lift-letter{
+  font-family:'Playfair Display',serif;
+  font-size:30px;font-weight:700;color:var(--p);
+  line-height:1;min-width:28px;
+}
+.lift-info strong{
+  display:block;font-size:15px;font-weight:600;
+  color:var(--tx);margin-bottom:3px;
+}
+.lift-info span{font-size:14px;color:var(--txm);line-height:1.55}
+
+.lift-note{
+  margin-top:22px;font-size:14px;
+  color:var(--txm);font-style:italic;
+}
+
+.lift-photo{
+  border-radius:14px;overflow:hidden;
+  box-shadow:0 24px 64px rgba(123,58,80,.13);
+  aspect-ratio:4/5;
+}
+.lift-photo img{width:100%;height:100%;object-fit:cover}
+
+@media(max-width:768px){
+  .s-lift{padding:56px 0}
+  .lift-grid{grid-template-columns:1fr;gap:32px}
+  .lift-photo{order:-1;aspect-ratio:4/3;border-radius:10px}
+  .lift-text h2{font-size:26px}
+}
+
+
+/* ════════════════════════════════════════════════════════
+   SECTION — HOW IT WORKS
+════════════════════════════════════════════════════════ */
+
+.s-how{background:var(--bg);padding:92px 0;text-align:center}
+
+.how-box{max-width:800px;margin:0 auto}
+.how-box h2{font-size:34px;font-weight:600;margin-bottom:12px}
+.how-lead{color:var(--txm);font-size:16px;margin-bottom:52px}
+
+.steps{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:36px;
+}
+.step{display:flex;flex-direction:column;align-items:center;gap:16px}
+.step-num{
+  width:54px;height:54px;border-radius:50%;
+  background:var(--p);color:#fff;
+  font-family:'Playfair Display',serif;
+  font-size:22px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+}
+.step-ttl{font-size:16px;font-weight:600;line-height:1.4;color:var(--tx)}
+.step-dsc{font-size:14px;color:var(--txm);line-height:1.65}
+
+@media(max-width:768px){
+  .s-how{padding:56px 0}
+  .how-box h2{font-size:26px}
+  .how-lead{margin-bottom:36px}
+  .steps{
+    grid-template-columns:1fr;gap:24px;
+    text-align:left;
+  }
+  .step{flex-direction:row;align-items:flex-start;gap:16px}
+  .step-num{width:46px;height:46px;font-size:18px;flex-shrink:0}
+  .step-body{flex:1}
+}
+
+
+/* ════════════════════════════════════════════════════════
+   SECTION — WHAT YOU GET
+════════════════════════════════════════════════════════ */
+
+.s-get{background:var(--bga);padding:92px 0}
+
+.get-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:68px;align-items:center;
+}
+
+.get-text h2{font-size:34px;font-weight:600;margin-bottom:32px}
+
+.get-items{display:flex;flex-direction:column;gap:16px}
+.get-item{
+  display:flex;align-items:flex-start;gap:14px;
+  padding:20px;background:#fff;
+  border-radius:10px;border:1px solid var(--brd);
+}
+.get-tag{
+  font-family:'Inter',sans-serif;
+  font-size:10px;font-weight:700;
+  letter-spacing:.8px;padding:4px 10px;
+  border-radius:4px;white-space:nowrap;
+  flex-shrink:0;margin-top:2px;
+}
+.tag-main{background:var(--p);color:#fff}
+.tag-bonus{background:var(--a);color:#fff}
+.get-desc strong{
+  display:block;font-size:15px;font-weight:600;
+  color:var(--tx);margin-bottom:5px;
+}
+.get-desc span{font-size:14px;color:var(--txm);line-height:1.6}
+
+.mockup-wrap{
+  border-radius:14px;overflow:hidden;
+  box-shadow:0 24px 64px rgba(0,0,0,.1);
+}
+.mockup-wrap img{width:100%;display:block}
+
+@media(max-width:768px){
+  .s-get{padding:56px 0}
+  .get-grid{grid-template-columns:1fr;gap:32px}
+  .get-text h2{font-size:26px;margin-bottom:24px}
+  .mockup-wrap{border-radius:10px}
+}
+
+
+/* ════════════════════════════════════════════════════════
+   SECTION — CLOSING FEAR (image background)
+════════════════════════════════════════════════════════ */
+
+.s-closing{position:relative;padding:104px 0;overflow:hidden}
+
+.closing-bg{position:absolute;inset:0;z-index:0}
+.closing-bg img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
+.closing-bg::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(
+    105deg,
+    rgba(18,8,13,.94) 0%,
+    rgba(18,8,13,.80) 50%,
+    rgba(18,8,13,.45) 100%
+  );
+}
+
+.closing-content{
+  position:relative;z-index:1;
+  max-width:580px;
+}
+.closing-content h2{
+  font-size:34px;font-weight:600;
+  color:#fff;margin-bottom:22px;
+}
+.closing-content p{
+  color:rgba(255,255,255,.78);
+  font-size:17px;margin-bottom:16px;
+  line-height:1.7;
+}
+.closing-q{
+  font-family:'Playfair Display',serif;
+  font-size:22px;font-weight:600;font-style:italic;
+  color:var(--a);margin:28px 0 34px;
+  line-height:1.4;
+}
+.closing-content .btn{font-size:16px;padding:17px 36px}
+
+@media(max-width:768px){
+  .s-closing{padding:72px 0}
+  .closing-bg::after{
+    background:rgba(18,8,13,.82);
+  }
+  .closing-content h2{font-size:26px}
+  .closing-content .btn{width:100%;padding:16px}
+  .closing-q{font-size:18px}
+}
+
+
+/* ════════════════════════════════════════════════════════
+   SECTION — PRICE + CTA
+════════════════════════════════════════════════════════ */
+
+.s-price{background:var(--bgd);padding:92px 0 116px;text-align:center}
+
+.price-box-outer{max-width:600px;margin:0 auto}
+.price-box-outer h2{
+  font-size:30px;font-weight:600;
+  color:#fff;margin-bottom:44px;line-height:1.25;
+}
+
+.price-card{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:16px;padding:44px 48px;
+}
+.price-coret{
+  font-size:20px;color:var(--prc);
+  text-decoration:line-through;margin-bottom:6px;
+}
+.price-main{
+  font-family:'Playfair Display',serif;
+  font-size:58px;font-weight:700;
+  color:var(--a);line-height:1;margin-bottom:8px;
+}
+.price-sub{
+  font-size:13px;color:rgba(255,255,255,.45);
+  margin-bottom:36px;
+}
+
+.price-cta-wrap{
+  display:flex;justify-content:center;margin-bottom:28px;
+}
+.price-cta-wrap .btn{
+  width:100%;max-width:420px;
+  font-size:17px;padding:20px 40px;
+}
+
+.risk{
+  list-style:none;
+  display:flex;flex-direction:column;gap:10px;
+  max-width:340px;margin:0 auto;
+  text-align:left;
+}
+.risk li{
+  display:flex;align-items:center;gap:10px;
+  font-size:14px;color:rgba(255,255,255,.65);
+}
+.risk li::before{
+  content:'✓';color:var(--a);
+  font-weight:700;font-size:15px;
+}
+
+@media(max-width:768px){
+  .s-price{padding:56px 0 100px}
+  .price-box-outer h2{font-size:24px;margin-bottom:32px}
+  .price-card{padding:28px 24px}
+  .price-main{font-size:44px}
+  .price-cta-wrap .btn{font-size:16px;padding:17px 24px}
+}
+
+
+/* ════════════════════════════════════════════════════════
+   STICKY CTA BAR — fixed bottom, both desktop & mobile
+════════════════════════════════════════════════════════ */
+
+.sticky{
+  position:fixed;bottom:0;left:0;right:0;z-index:1000;
+  background:var(--bgd);
+  padding:13px 28px;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;
+  box-shadow:0 -2px 20px rgba(0,0,0,.3);
+  border-top:1px solid rgba(255,255,255,.07);
+  transform:translateY(100%);
+  transition:transform .34s ease;
+}
+.sticky.on{transform:translateY(0)}
+
+.sticky-lbl{
+  color:rgba(255,255,255,.68);
+  font-size:14px;line-height:1.4;flex:1;
+}
+.sticky-lbl strong{color:#fff;font-weight:600}
+
+.btn-sticky{
+  background:var(--a);color:#fff;
+  font-family:'Inter',sans-serif;
+  font-size:15px;font-weight:600;
+  padding:12px 26px;border-radius:6px;
+  border:none;cursor:pointer;
+  white-space:nowrap;flex-shrink:0;
+  transition:background .2s;
+  text-decoration:none;
+}
+.btn-sticky:hover{background:var(--ad)}
+
+@media(max-width:480px){
+  .sticky{flex-direction:column;padding:14px 20px 18px;gap:10px}
+  .sticky-lbl{text-align:center;font-size:13px}
+  .btn-sticky{width:100%;text-align:center;padding:14px;font-size:15px}
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════════════ -->
+<section class="hero" id="hero">
+  <div class="hero-text">
+    <p class="hero-eyebrow anim">Metode LIFT · Program 14 Hari</p>
+    <h1 class="hero-h1 anim d1">
+      Tiap Hari Wajahmu Ditarik ke Bawah. Dan Kamu Nggak Sadar Ini Sudah Berlangsung Bertahun-tahun.
+    </h1>
+    <p class="hero-sub anim d2">
+      Ada lapisan di wajahmu yang skincare nggak bisa sentuh. Program 14 hari untuk merawatnya dari rumah, <strong>tanpa jarum</strong>, cukup 5 sampai 20 menit sehari.
+    </p>
+    <div class="hero-actions anim d3">
+      <a href="#price" class="btn btn-rose">Ya, Saya Mau Mulai Hari Ini</a>
+      <p class="hero-note">Akses seumur hidup · Tanpa biaya bulanan</p>
+    </div>
+  </div>
+
+  <div class="hero-img">
+    <img
+      src="https://drive.google.com/thumbnail?id=1OkMmOqx_mfFUDlXBrU5XHUATAByQrXQB&sz=w1600"
+      alt="Perempuan menyadari perubahan pada wajahnya"
+      loading="eager" fetchpriority="high"
+    >
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════
+     PROBLEM
+═══════════════════════════════════════════════════ -->
+<section class="s-problem">
+  <div class="wrap">
+    <div class="problem-grid">
+
+      <div class="problem-text anim">
+        <h2>Ada yang Sedang Terjadi pada Wajahmu. Diam-diam. Tiap Hari.</h2>
+        <ul class="problem-list">
+          <li>Tiap hari kamu mengatupkan rahang tanpa sadar</li>
+          <li>Tiap pagi kepala menunduk ke ponsel sebelum kaki menapak lantai</li>
+          <li>Tiap malam tidur di sisi yang sama</li>
+          <li>Tiap kali tekanan datang, bahu naik sendiri</li>
+        </ul>
+        <p class="problem-body">
+          Satu-satu, terasa sepele. Tapi ini bukan soal satu kebiasaan. Ini soal ratusan kali pengulangan, tiap hari, selama bertahun-tahun, yang perlahan membentuk sesuatu yang nggak kamu minta.
+        </p>
+        <span class="efek-pill">&#9670; Efek Tarik-Turun Harian</span>
+        <p class="problem-body" style="margin-top:16px">
+          Bukan perubahan yang terjadi seketika. Tapi perubahan yang kamu baru sadari saat melihat foto lama dan bertanya, "Wajahku kok beda ya?"
+        </p>
+      </div>
+
+      <div class="problem-photo anim d1">
+        <img
+          src="https://drive.google.com/thumbnail?id=1u23rqKrm4R6CskETK1_XwSFabOudkI36&sz=w1200"
+          alt="Kebiasaan harian yang memengaruhi tampilan wajah"
+          loading="lazy"
+        >
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════
+     AGITATION
+═══════════════════════════════════════════════════ -->
+<section class="s-agitation">
+  <div class="wrap">
+    <div class="agitation-box">
+      <h2 class="anim">Skincare Berapapun Harganya Nggak Bisa Menyentuh Ini.</h2>
+      <p class="anim d1">Mungkin kamu sudah pakai retinol. Sudah rutin double cleansing. Sudah invest ke yang mahal-mahal.</p>
+      <p class="anim d1">Dan itu bagus. Tapi <strong>skincare kerjanya di permukaan kulit.</strong></p>
+      <p class="anim d2">
+        Yang sedang mengubah tampilan wajahmu ada di lapisan yang jauh lebih dalam. Di sana ada ketegangan otot yang menumpuk karena kebiasaan bertahun-tahun. Ada posisi kepala yang sudah bergeser tanpa kamu sadari. Ada pola dominan di satu sisi karena cara tidur dan cara mengunyah yang sama terus-menerus.
+      </p>
+      <blockquote class="stark anim d3">"Nggak ada serum yang bisa memperbaiki itu."</blockquote>
+      <p class="anim d3">
+        Kalau ini dibiarkan saja? Semakin lama, semakin dalam polanya tertanam. Semakin susah di-reset. Sampai akhirnya tinggal dua pilihan: <strong>ikhlaskan, atau suntik.</strong>
+      </p>
+      <p style="font-size:15px;color:var(--txm);margin-top:10px" class="anim d3">
+        Padahal bahkan suntik pun nggak optimal kalau ketegangan di lapisan bawahnya belum diselesaikan.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════
+     FOR WHO
+═══════════════════════════════════════════════════ -->
+<section class="s-forwho">
+  <div class="wrap">
+    <div class="forwho-box">
+      <h2 class="anim">Ini untuk Kamu yang Sudah Mulai Ngerasainnya.</h2>
+      <p class="forwho-lead anim d1">Ini bukan untuk yang baru mau "antisipasi sejak dini." Ini untuk yang sudah merasakan bedanya.</p>
+
+      <div class="forwho-items">
+        <div class="forwho-item anim d1">
+          <span class="forwho-icon">&#9670;</span>
+          <span>Waktu lihat cermin pagi hari, wajah nggak seringan dulu</span>
+        </div>
+        <div class="forwho-item anim d2">
+          <span class="forwho-icon">&#9670;</span>
+          <span>Sudah rutin pakai skincare tapi tampilan wajah tetap terasa berat</span>
+        </div>
+        <div class="forwho-item anim d2">
+          <span class="forwho-icon">&#9670;</span>
+          <span>Nggak mau suntik tapi selama ini nggak tahu ada cara lain</span>
+        </div>
+        <div class="forwho-item anim d3">
+          <span class="forwho-icon">&#9670;</span>
+          <span>Sudah di atas 30 dan ngerasa harus segera melakukan sesuatu, tapi belum tahu harus mulai dari mana</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════
+     SOLUTION — LIFT METHOD
+═══════════════════════════════════════════════════ -->
+<section class="s-lift">
+  <div class="wrap">
+    <div class="lift-grid">
+
+      <div class="lift-text anim">
+        <h2>Metode LIFT: 4 Lapis Perawatan yang Nggak Pernah Ada di Skincare Manapun.</h2>
+        <p>Selama ini kamu merawat bagian yang terlihat. Lapisan kulit, tekstur, hidrasi. Ada 4 lapisan lain yang justru menentukan bagaimana wajah terlihat dan terasa setiap harinya.</p>
+
+        <div class="lift-cards">
+          <div class="lift-card anim d1">
+            <div class="lift-letter">L</div>
+            <div class="lift-info">
+              <strong>Lepaskan</strong>
+              <span>Ketegangan di rahang, leher, dan bahu yang sudah bertahun-tahun menumpuk tanpa pernah benar-benar dilepaskan</span>
+            </div>
+          </div>
+          <div class="lift-card anim d2">
+            <div class="lift-letter">I</div>
+            <div class="lift-info">
+              <strong>Imbangkan</strong>
+              <span>Pola otot yang terlalu dominan di satu sisi karena kebiasaan tidur, cara mengunyah, dan posisi kerja yang sama setiap hari</span>
+            </div>
+          </div>
+          <div class="lift-card anim d3">
+            <div class="lift-letter">F</div>
+            <div class="lift-info">
+              <strong>Fasilitasi</strong>
+              <span>Aliran wajah supaya nggak terasa berat dan sembap, terutama di pagi hari</span>
+            </div>
+          </div>
+          <div class="lift-card anim d4">
+            <div class="lift-letter">T</div>
+            <div class="lift-info">
+              <strong>Tegakkan</strong>
+              <span>Fondasi postur yang menentukan bagaimana wajahmu dipresentasikan ke dunia setiap hari</span>
+            </div>
+          </div>
+        </div>
+        <p class="lift-note">Satu sesi, 5 sampai 20 menit. Tidak butuh alat. Tidak perlu keluar rumah.</p>
+      </div>
+
+      <div class="lift-photo anim d1">
+        <img
+          src="https://drive.google.com/thumbnail?id=1q-gnLja9cJ2sjbQp77Ymz-29JIN_rZVu&sz=w1200"
+          alt="Perempuan melakukan ritual perawatan wajah"
+          loading="lazy"
+        >
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════
+     HOW IT WORKS
+═══════════════════════════════════════════════════ -->
+<section class="s-how">
+  <div class="wrap">
+    <div class="how-box">
+      <h2 class="anim">14 Hari. Satu Sesi Sehari. Sesimpel 3 Langkah.</h2>
+      <p class="how-lead anim d1">Tidak ada yang perlu dihafalkan. Tidak butuh alat khusus.</p>
+
+      <div class="steps">
+        <div class="step anim d1">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-ttl">Kenali kondisi awalmu dulu</div>
+            <div class="step-dsc">Sebelum mulai latihan apapun, kamu tahu persis di mana letak masalah utamanya. Nggak asal gerak, nggak buang-buang waktu.</div>
+          </div>
+        </div>
+        <div class="step anim d2">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-ttl">Ikuti sesi sesuai kondisi harianmu</div>
+            <div class="step-dsc">Tiap bab ada teknik yang langsung bisa dipraktekkan. Ada versi 5 menit buat hari yang sibuk, ada versi 20 menit untuk sesi yang lebih lengkap.</div>
+          </div>
+        </div>
+        <div class="step anim d3">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-ttl">Pertahankan dengan sesedikit 5 menit</div>
+            <div class="step-dsc">Setelah 14 hari, kamu punya sistem yang bisa jalan bahkan di hari paling padat sekalipun.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════
+     WHAT YOU GET
+═══════════════════════════════════════════════════ -->
+<section class="s-get">
+  <div class="wrap">
+    <div class="get-grid">
+
+      <div class="get-text anim">
+        <h2>Ini yang Kamu Dapatkan Hari Ini:</h2>
+        <div class="get-items">
+          <div class="get-item">
+            <span class="get-tag tag-main">UTAMA</span>
+            <div class="get-desc">
+              <strong>Facelift Tanpa Botox</strong>
+              <span>Program 14 hari lengkap. 6 bab, masing-masing dengan teknik yang bisa langsung dipraktekkan dari hari pertama. Nggak butuh alat. Nggak perlu keluar rumah.</span>
+            </div>
+          </div>
+          <div class="get-item anim d1">
+            <span class="get-tag tag-bonus">BONUS 1</span>
+            <div class="get-desc">
+              <strong>LIFT Action Kit</strong>
+              <span>Workbook, tracker harian 14 hari, dan lembar evaluasi yang sudah siap pakai. Tinggal buka, langsung dipakai.</span>
+            </div>
+          </div>
+          <div class="get-item anim d2">
+            <span class="get-tag tag-bonus">BONUS 2</span>
+            <div class="get-desc">
+              <strong>LIFT Routine Library</strong>
+              <span>Kumpulan rutinitas 1, 5, 10, dan 20 menit untuk berbagai kondisi. Termasuk panduan memilih rutinitas berdasarkan apa yang kamu rasakan hari itu.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mockup-wrap anim d1">
+        <img
+          src="https://drive.google.com/thumbnail?id=1FZASr_HtFq0hyIjX2pnpVrGXWpqh511u&sz=w1000"
+          alt="Facelift Tanpa Botox — ebook dan bonus"
+          loading="lazy"
+        >
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════
+     CLOSING FEAR — image background
+═══════════════════════════════════════════════════ -->
+<section class="s-closing">
+  <div class="closing-bg">
+    <img
+      src="https://drive.google.com/thumbnail?id=15NUPWfH5P9W8hTAb7dH05s7e3PaN7Y0T&sz=w1600"
+      alt=""
+      loading="lazy"
+      aria-hidden="true"
+    >
+  </div>
+
+  <div class="wrap">
+    <div class="closing-content anim">
+      <h2>Semakin Lama Kamu Tunggu, Semakin Dalam Polanya Tertanam.</h2>
+      <p>Efek Tarik-Turun Harian nggak berhenti sementara kamu masih mempertimbangkan.</p>
+      <p>Rahang terus mengatup. Kepala terus menunduk. Kebiasaan terus berulang.</p>
+      <p>Dan tiap hari yang berlalu, polanya semakin mengakar. Semakin susah di-reset setelah ini.</p>
+      <div class="closing-q">Kalau bukan hari ini, kapan?</div>
+      <a href="#price" class="btn btn-amber">Ya, Saya Mulai 14 Hari Ini</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════
+     PRICE + CTA
+═══════════════════════════════════════════════════ -->
+<section class="s-price" id="price">
+  <div class="wrap">
+    <div class="price-box-outer">
+      <h2 class="anim">Untuk Wajah yang Harus Kamu Pakai Seumur Hidup, Ini Investasinya:</h2>
+
+      <div class="price-card anim d1">
+        <div class="price-coret">Rp 247.000</div>
+        <div class="price-main">Rp 127.000</div>
+        <div class="price-sub">Harga yang ada sekarang &middot; Akses seumur hidup</div>
+
+        <div class="price-cta-wrap">
+          <a href="#" class="btn btn-amber">Ya, Saya Mulai 14 Hari Ini</a>
+        </div>
+
+        <ul class="risk">
+          <li>Akses langsung setelah pembelian</li>
+          <li>Bisa dibuka di HP, tablet, atau laptop</li>
+          <li>Tidak ada biaya tambahan</li>
+          <li>Bisa diulang programnya kapan saja</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════
+     STICKY CTA BAR — fixed bottom
+═══════════════════════════════════════════════════ -->
+<div class="sticky" id="sticky">
+  <div class="sticky-lbl">
+    Harga naik sewaktu-waktu. Sekarang masih <strong>Rp 127.000</strong>
+  </div>
+  <a href="#price" class="btn-sticky">Mulai Hari Ini</a>
+</div>
+
+
+<script>
+// ── Scroll-reveal animations ─────────────────────────
+const animEls = document.querySelectorAll('.anim');
+const io = new IntersectionObserver(
+  entries => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }),
+  { threshold: 0.1 }
+);
+animEls.forEach(el => io.observe(el));
+
+// ── Sticky CTA: muncul setelah hero tidak terlihat ───
+const heroEl  = document.getElementById('hero');
+const stickyEl = document.getElementById('sticky');
+const ioHero = new IntersectionObserver(
+  ([entry]) => stickyEl.classList.toggle('on', !entry.isIntersecting),
+  { threshold: 0 }
+);
+ioHero.observe(heroEl);
+</script>
+
+</body>
+</html>
