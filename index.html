@@ -113,47 +113,82 @@ h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.15}
 .hero-img{overflow:hidden}
 .hero-img img{width:100%;height:100%;object-fit:cover;object-position:center 15%}
 
-/* ── MOBILE: image as full background ─────────── */
+/* ── Desktop: hide mobile image element ──────── */
+.hero-img-mob{display:none}
+
+/* ── MOBILE: headline → image → sub → CTA ─────── */
 @media(max-width:768px){
   .hero{
     grid-template-columns:1fr;
-    min-height:100svh;
+    min-height:auto;
+    background:var(--bga);
   }
-  .hero-img{
-    position:absolute;inset:0;z-index:0;
-  }
-  .hero-img img{object-position:center 20%}
-  .hero-img::after{
-    content:'';position:absolute;inset:0;
-    background:linear-gradient(
-      to bottom,
-      rgba(18,8,13,.28) 0%,
-      rgba(18,8,13,.55) 42%,
-      rgba(18,8,13,.82) 72%,
-      rgba(18,8,13,.93) 100%
-    );
-  }
+
+  /* Hide the desktop right-column image */
+  .hero-img-desk{display:none}
+
+  /* Text column: normal stacked flow, light bg */
   .hero-text{
-    position:relative;z-index:1;
-    min-height:100svh;
-    justify-content:flex-end;
-    padding:48px 20px 52px;
+    padding:44px 20px 52px;
+    justify-content:flex-start;
+    min-height:auto;
+    position:static;
+    z-index:auto;
   }
+
+  .hero-eyebrow{color:var(--a);margin-bottom:14px}
+
   .hero-h1{
     font-size:23px;line-height:1.22;
-    max-width:100%;margin-bottom:14px;
-    letter-spacing:0;color:#fff;
+    max-width:100%;margin-bottom:0;
+    letter-spacing:0;color:var(--tx);
   }
+
   .hero-sub{
     font-size:15px;max-width:100%;
-    margin-bottom:28px;
-    color:rgba(255,255,255,.78);
+    margin-bottom:28px;color:var(--txm);
   }
-  .hero-sub strong{color:#fff}
-  .hero-eyebrow{color:var(--a)}
+  .hero-sub strong{color:var(--tx)}
+
   .hero-actions{align-items:stretch;width:100%}
   .hero-actions .btn{min-width:0;width:100%;font-size:16px;padding:16px 20px}
-  .hero-note{color:rgba(255,255,255,.55)}
+  .hero-note{color:var(--txm)}
+
+  /* Mobile hero image — edge-to-edge, 3:4 crop, face-focused */
+  .hero-img-mob{
+    display:block;
+    position:relative;
+    overflow:hidden;
+    aspect-ratio:3/4;
+    /* bleed past hero-text's 20px side padding → full viewport width */
+    margin:20px -20px 24px;
+  }
+
+  .hero-img-mob img{
+    width:100%;height:100%;
+    object-fit:cover;
+    /* keep face + upper body in frame — 12% pulls camera toward top */
+    object-position:center 12%;
+    display:block;
+  }
+
+  /* Gradient top — blends into page bg */
+  .hero-img-mob::before{
+    content:'';
+    position:absolute;top:0;left:0;right:0;
+    height:15%;
+    background:linear-gradient(to bottom, var(--bga) 0%, transparent 100%);
+    z-index:1;pointer-events:none;
+  }
+
+  /* Gradient bottom — blends into page bg */
+  .hero-img-mob::after{
+    content:'';
+    position:absolute;bottom:0;left:0;right:0;
+    height:15%;
+    background:linear-gradient(to top, var(--bga) 0%, transparent 100%);
+    z-index:1;pointer-events:none;
+  }
 }
 
 @media(min-width:769px) and (max-width:1024px){
@@ -598,6 +633,16 @@ h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.15}
     <h1 class="hero-h1 anim d1">
       Tiap Hari Wajahmu Ditarik ke Bawah. Dan Kamu Nggak Sadar Ini Sudah Berlangsung Bertahun-tahun.
     </h1>
+
+    <!-- Mobile-only: image between headline and sub -->
+    <div class="hero-img-mob">
+      <img
+        src="https://drive.google.com/thumbnail?id=1OkMmOqx_mfFUDlXBrU5XHUATAByQrXQB&sz=w1600"
+        alt="Perempuan menyadari perubahan pada wajahnya"
+        loading="eager"
+      >
+    </div>
+
     <p class="hero-sub anim d2">
       Ada lapisan di wajahmu yang skincare nggak bisa sentuh. Program 14 hari untuk merawatnya dari rumah, <strong>tanpa jarum</strong>, cukup 5 sampai 20 menit sehari.
     </p>
@@ -607,7 +652,7 @@ h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.15}
     </div>
   </div>
 
-  <div class="hero-img">
+  <div class="hero-img hero-img-desk">
     <img
       src="https://drive.google.com/thumbnail?id=1OkMmOqx_mfFUDlXBrU5XHUATAByQrXQB&sz=w1600"
       alt="Perempuan menyadari perubahan pada wajahnya"
